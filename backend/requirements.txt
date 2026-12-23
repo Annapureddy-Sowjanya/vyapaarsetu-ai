@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+SQLAlchemy
+PyMySQL
+alembic
+PyMuPDF
+Pillow
+pytesseract
+pytest
+pytest-asyncio
+httpx
+slowapi
+reportlab

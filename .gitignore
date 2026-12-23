@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+
+# Python environments
+.venv/
+venv/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+dist/
+
+# Runtime logs and uploads
+*.log
+uploads/*
